@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delser Limited - Official Corporate Profile</title>
+    <style>
+        /* Premium Corporate Color Palette */
+        :root {
+            --primary-dark: #0f172a; /* Sleek Slate Dark */
+            --secondary-dark: #1e293b;
+            --accent-gold: #c5a880; /* Elegant Corporate Gold */
+            --text-light: #f8fafc;
+            --text-muted: #64748b;
+            --bg-body: #f8fafc;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+        }
+
+        body {
+            background-color: var(--bg-body);
+            color: var(--primary-dark);
+            line-height: 1.6;
+        }
+
+        /* Sleek Top Navigation Bar */
+        nav {
+            background-color: var(--primary-dark);
+            padding: 25px 50px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            border-bottom: 3px solid var(--accent-gold);
+            box-shadow: 0 4px 30px rgba(0, 0, 0, 0.05);
+        }
+
+        .logo {
+            color: var(--text-light);
+            font-size: 1.5rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+        }
+
+        .logo span {
+            color: var(--accent-gold);
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 35px;
+        }
+
+        .nav-links a {
+            color: #94a3b8;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+            transition: var(--transition);
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links a:hover {
+            color: var(--accent-gold);
+        }
+
+        /* Minimalist High-End Hero Section */
+        .hero {
+            background: linear-gradient(rgba(15, 23, 42, 0.9), rgba(30, 41, 59, 0.95));
+            color: var(--text-light);
+            padding: 140px 20px;
+            text-align: center;
+            position: relative;
+        }
+
+        .compliance-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(197, 168, 128, 0.1);
+            border: 1px solid var(--accent-gold);
+            color: var(--accent-gold);
+            padding: 6px 18px;
+            border-radius: 4px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1.5px;
+            margin-bottom: 25px;
+        }
+
+        .hero h1 {
+            font-size: 3.5rem;
+            font-weight: 800;
+            letter-spacing: -0.5px;
+            margin-bottom: 20px;
+            color: var(--text-light);
+        }
+
+        .hero p {
+            font-size: 1.25rem;
+            color: #94a3b8;
+            max-width: 650px;
+            margin: 0 auto;
+            font-weight: 400;
+        }
+
+        /* Main Structured Section */
+        .container {
+            max-width: 1200px;
+            margin: -60px auto 80px auto;
+            padding: 0 25px;
+            position: relative;
+            z-index: 10;
+        }
+
+        /* Split Layout Grid */
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 30px;
+        }
+
+        @media (min-width: 900px) {
+            .grid {
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+
+        /* Premium Minimalist Cards */
+        .info-card {
+            background: var(--card-bg);
+            padding: 45px;
+            border-radius: 8px;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.03);
+            border: 1px solid var(--border-color);
+            transition: var(--transition);
+        }
+
+        .info-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 20px 40px rgba(15, 23, 42, 0.06);
+            border-color: #cbd5e1;
+        }
+
+        .card-heading {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--primary-dark);
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+            position: relative;
+            letter-spacing: 0.5px;
+        }
+
+        .card-heading::after {
+            content: '';
+            position: absolute;
+            bottom: -1px;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: var(--accent-gold);
+        }
+
+        /* Clean Enterprise Data Rows */
+        .data-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        .data-table tr {
+            border-bottom: 1px solid #f1f5f9;
+        }
+
+        .data-table tr:last-child {
+            border-bottom: none;
+        }
+
+        .data-table th {
+            text-align: left;
+            padding: 16px 0;
+            color: var(--text-muted);
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .data-table td {
+            text-align: right;
+            padding: 16px 0;
+            color: var(--primary-dark);
+            font-weight: 600;
+            font-size: 1rem;
+        }
+
+        /* Elegant Badges */
+        .status-tag {
+            background-color: #f1f5f9;
+            color: var(--primary-dark);
+            padding: 4px 12px;
+            border-radius: 4px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            border: 1px solid var(--border-color);
+        }
+
+        .address-box {
+            font-size: 0.95rem;
+            font-weight: 600;
+            color: var(--primary-dark);
+            line-height: 1.6;
+            max-width: 300px;
+            display: inline-block;
+            text-align: right;
+        }
+
+        /* Statutory Compliance Panel */
+        .regulatory-panel {
+            background: var(--card-bg);
+            border-radius: 8px;
+            padding: 30px 40px;
+            margin-top: 40px;
+            box-shadow: 0 4px 20px rgba(15, 23, 42, 0.02);
+            border-left: 4px solid var(--accent-gold);
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .regulatory-panel p {
+            color: var(--text-muted);
+            font-size: 0.9rem;
+            line-height: 1.6;
+        }
+
+        /* Minimalist Footer */
+        footer {
+            background-color: var(--primary-dark);
+            color: var(--text-light);
+            padding: 60px 20px;
+            text-align: center;
+            margin-top: 100px;
+            border-top: 1px solid rgba(255, 255, 255, 0.05);
+        }
+
+        footer .brand-title {
+            font-size: 1.3rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+
+        footer p {
+            color: #64748b;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Professional Executive Navbar -->
+    <nav>
+        <div class="logo">DELSER<span>LIMITED</span></div>
+        <ul class="nav-links">
+            <li><a href="#about">Corporate Overview</a></li>
+            <li><a href="#credentials">Statutory Profile</a></li>
+            <li><a href="#regulatory">Compliance</a></li>
+        </ul>
+    </nav>
+
+    <!-- Clean Corporate Hero Section -->
+    <section class="hero" id="about">
+        <div class="compliance-badge">
+            Official FBR Taxpayer Profile
+        </div>
+        <h1>DELSER LIMITED</h1>
+        <p>A legally compliant corporate entity dedicated to sustainable business operations and structural transparency.</p>
+    </section>
+
+    <!-- Main Content Container -->
+    <div class="container" id="credentials">
+        <div class="grid">
+            
+            <!-- Left Card: Corporate Registry -->
+            <div class="info-card">
+                <div class="card-heading">Corporate Registration</div>
+                <table class="data-table">
+                    <tr>
+                        <th>Company Name</th>
+                        <td>DELSER LIMITED</td>
+                    </tr>
+                    <tr>
+                        <th>Registration No.</th>
+                        <td>0049740</td>
+                    </tr>
+                    <tr>
+                        <th>Incorporation No.</th>
+                        <td>850406186</td>
+                    </tr>
+                    <tr>
+                        <th>Date of Registration</th>
+                        <td>10-March-2005</td>
+                    </tr>
+                    <tr>
+                        <th>Incorporation Date</th>
+                        <td>28-October-2023</td>
+                    </tr>
+                    <tr>
+                        <th>Type of Person</th>
+                        <td><span class="status-tag">Company</span></td>
+                    </tr>
+                </table>
+            </div>
+
+            <!-- Right Card: Statutory Parameters -->
+            <div class="info-card">
+                <div class="card-heading">Taxation & Operations</div>
+                <table class="data-table">
+                    <tr>
+                        <th>Activity Type</th>
+                        <td><span class="status-tag" style="background-color: #fef3c7; color: #92400e; border-color: #fde68a;">Business</span></td>
+                    </tr>
+                    <tr>
+                        <th>Tax Jurisdiction Office</th>
+                        <td>CRO Lahore</td>
+                    </tr>
+                    <tr>
+                        <th>Registered Address</th>
+                        <td>
+                            <span class="address-box">
+                                27 KM, MULTAN ROAD Near Maraka Lahore, 52801 Pakistan
+                            </span>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+        </div>
+
+        <!-- Compliance Banner -->
+        <div class="regulatory-panel" id="regulatory">
+            <div>
+                <p><strong>Regulatory Compliance Notice:</strong> The information displayed above represents the official records extracted from the Taxpayer Registration Certificate issued under Section 181C of the Income Tax Ordinance 2001 by the Federal Board of Revenue (FBR), Government of Pakistan.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Elegant Footer -->
+    <footer>
+        <div class="brand-title">DELSER LIMITED</div>
+        <p>Registered Office: 27 KM, Multan Road, Near Maraka Lahore, Pakistan.</p>
+        <p style="margin-top: 15px; color: #475569;">&copy; 2026 Delser Limited. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
